@@ -1,6 +1,7 @@
+
 <div align="center">
- <h1 align="center">Hi, I'm Avik 👋</h1>
- <h3 align="center">Full Stack Developer | Next.js Specialist</h3>
+ <h1 align="center">Hi, I'm Avik Nayak👋</h1>
+ <h3 align="center">Product Engineer | Full-stack Engineer</h3>
 </div>
 
 <p align="center">
@@ -10,51 +11,56 @@
 
 ---
 
-## 🧑‍💻 About Me
+### 🧑‍💻 About Me
 
-I'm a Full Stack Developer based in India, passionate about building modern web applications that are as robust under the hood as they are beautiful on the screen. I specialize in the **Next.js** ecosystem, TypeScript, and Tailwind CSS. 
+I'm a Full-Stack Developer from India. I build the parts of the app that actually make it work—connecting databases, handling payments, and managing data. I focus on making software reliable and functional, rather than just making it look pretty.
 
-## 💡 My Coding Philosophy
-> *"Code is read much more often than it is written."*
+### 💡 Philosophy
 
-I strongly believe in writing clean, readable code with descriptive naming conventions. I'd rather spend an extra five minutes naming a variable perfectly than leave a confusing single-letter alias for my future self to decipher. Great Developer Experience (DX) isn't just for the end user—it applies to the codebase too!
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,mongodb,prisma,supabase,mysql,git,github,vercel" alt="Tech Stack" />
-</p>
+> *"Code should be written in a way that is clear to the business and not a puzzle to the next developer."*
 
 ---
 
-## 🚀 Featured Projects
+### 🛠️ What I Work With
+
+I categorize my stack by the problem it solves, rather than the framework:
+
+**State & Client Logic**
+<p><img src="https://skillicons.dev/icons?i=react,typescript,redux" /></p>
+
+**Backend & APIs**
+<p><img src="https://skillicons.dev/icons?i=nodejs,nextjs,express" /></p>
+
+**Data & Architecture**
+<p><img src="https://skillicons.dev/icons?i=postgresql,mongodb,prisma,supabase" /></p>
+
+**Tooling**
+<p><img src="https://skillicons.dev/icons?i=git,vercel,netlify,cloudflare,postman" /></p>
+
+---
+
+### 🚀 Featured Projects
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Landmarkr** 🏡 | A modern property listing platform featuring image uploads, advanced filtering, and a highly responsive UI. | Next.js 14, TypeScript, Tailwind, Prisma, Supabase | [GitHub](https://github.com/AvikNayak22/landmarkr) |
-| **Syntaxium** 💻 | A beautiful, browser-based code editor with real-time syntax highlighting and multi-language execution. | React, TypeScript, Tailwind, Zustand, Judge0 | [GitHub](https://github.com/AvikNayak22/syntaxium) |
-| **SpendWisely** 💰 | A personal finance tracker offering beautiful charts, category breakdowns, and actionable monthly insights. | React, Chart.js, Tailwind, Zustand | [GitHub](https://github.com/AvikNayak22/spendwisely) |
-
-> *Check out my [GitHub repositories](https://github.com/AvikNayak22?tab=repositories) for more!*
+| **Landmarkr** 🏡 | A property listing platform for real estate. | Next.js, TypeScript, Prisma, Supabase | [GitHub](https://github.com/AvikNayak22/landmarkr) |
+| **Syntaxium** 💻 | A browser-based code editor for students, developers. | React, TypeScript, Zustand, Judge0 | [GitHub](https://github.com/AvikNayak22/syntaxium) |
+| **SpendWisely** 💰 | A personal finance tracker for individuals. | React, Chart.js, Zustand | [GitHub](https://github.com/AvikNayak22/spendwisely) |
 
 ---
 
-## 📊 GitHub Analytics
+### 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aviknayak22&show_icons=true&theme=github_dark&hide_title=true&border_radius=10" alt="Avik's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aviknayak22&layout=compact&theme=github_dark&hide_title=true&border_radius=10" width="40%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=AvikNayak22&theme=github-dark&border_radius=10&date_format=M%20j%5B%2C%20Y%5D" width="50%" />
-</p>
+<table>
+  <p align="center">
+    <img src="https://github-stats-extended.vercel.app/api?username=AvikNayak22" />
+  </p>
+</table>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=AvikNayak22&border_radius=10&date_format=M%20j%5B%2C%20Y%5D" width="450" /></p>
 
 ---
 
-## 📫 Let's Connect!
+### 📫 Let's Connect
 
 <div align="center">
   <a href="https://linkedin.com/in/avik-nayak">
@@ -68,9 +74,6 @@ I strongly believe in writing clean, readable code with descriptive naming conve
   </a>
 </div>
 
-<p align="center">
-  <i>Always learning, building, and open to interesting collaborations. Let's build something awesome! 🚀</i>
-</p>
 
 
 
