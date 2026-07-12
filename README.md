@@ -43,7 +43,6 @@ I categorize my stack by the problem it solves, rather than the framework:
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Landmarkr** 🏡 | A property listing platform for real estate. | Next.js, TypeScript, Prisma, Supabase | [GitHub](https://github.com/AvikNayak22/landmarkr) |
 | **Syntaxium** 💻 | A browser-based code editor for students, developers. | React, TypeScript, Zustand, Judge0 | [GitHub](https://github.com/AvikNayak22/syntaxium) |
 | **SpendWisely** 💰 | A personal finance tracker for individuals. | React, Chart.js, Zustand | [GitHub](https://github.com/AvikNayak22/spendwisely) |
 
