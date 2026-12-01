@@ -13,11 +13,11 @@
 
 ### 🧑‍💻 About Me
 
-I'm a Full-Stack Developer from India. I build the parts of the app that actually make it work—connecting databases, handling payments, and managing data. I focus on making software reliable and functional, rather than just making it look pretty.
+Full-Stack Developer from India, building reliable software from database to UI.
 
 ### 💡 Philosophy
 
-> *"Code should be written in a way that is clear to the business and not a puzzle to the next developer."*
+> *"Simple to read, easy to change, safe to hand over."*
 
 ---
 
@@ -36,15 +36,6 @@ I categorize my stack by the problem it solves, rather than the framework:
 
 **Tooling**
 <p><img src="https://skillicons.dev/icons?i=git,vercel,netlify,cloudflare,postman" /></p>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Syntaxium** 💻 | A browser-based code editor for students, developers. | React, TypeScript, Zustand, Judge0 | [GitHub](https://github.com/AvikNayak22/syntaxium) |
-| **SpendWisely** 💰 | A personal finance tracker for individuals. | React, Chart.js, Zustand | [GitHub](https://github.com/AvikNayak22/spendwisely) |
 
 ---
 
